@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTX 50 Series News - PC Gear Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/article.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+<a href="index.html"><div class="logo">PC GEAR HUB</div></a>
+            <nav class="main-nav">
+
+                <a href="#" class="nav-item">PC Accessories</a>
+                <a href="#" class="nav-item">Daily News</a>
+                <a href="#" class="nav-item">Game Tips</a>
+            </nav>
+            <div class="user-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search products...">
+                    <button>&#x1F50D;</button>
+                </div>
+                <div class="auth-buttons">
+                    <button class="btn btn-login">Log In</button>
+                    <button class="btn btn-signup">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container article-container">
+        <article class="news-article">
+            <header class="article-header">
+                <h1 class="main-title">New GeForce RTX 50 Series Graphics Cards & Laptops Powered By NVIDIA Blackwell</h1>
+                <div class="article-meta">
+                    By <strong>Andrew Burnes</strong> on January 06, 2025
+                </div>
+            </header>
+
+            <div class="update-box">
+                <p><strong>January 15th, 2025:</strong> We have updated and expanded our GeForce RTX 50 Series performance charts...</p>
+                <p><strong>January 28th, 2025:</strong> The NVIDIA RTX Blackwell GPU Architecture whitepaper is now available.</p>
+            </div>
+
+            <section class="article-content">
+                <p>Powered by the NVIDIA Blackwell RTX architecture, <strong>GeForce RTX 50 Series graphics cards</strong> and laptops accelerate frame rates by up to <strong>8X</strong> using NVIDIA DLSS 4 with Multi Frame Generation, reduce latency by up to 75% using NVIDIA Reflex 2.</p>
+                
+                <div class="article-image">
+                    
+                </div>
+
+                <h2>Neural Rendering Is The Next Era Of Computer Graphics</h2>
+                <p>Neural rendering is the next era of computer graphics. By integrating neural networks into the rendering process, we can take dramatic leaps forward in performance, image quality, and interactivity.</p>
+                
+                <p>We've integrated neural networks inside of programmable shaders to create neural shaders. RTX Neural Shaders will drive the next decade of graphics innovations. They can be used to compress textures by up to 7X, saving massive amounts of graphics memory.</p>
+
+                <h2>NVIDIA Blackwell Architecture Innovations</h2>
+                <p>The NVIDIA RTX Blackwell architecture has been built and optimized for neural rendering. It has a massive amount of processing power, with new engines specifically designed to accelerate the next generation of neural rendering.</p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h4>Company Info</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="social-links">
+                    <a href="#">Twitter</a> | <a href="#">Facebook</a> | <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 PC Gear Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const currentUser = localStorage.getItem("currentUser");
+        const loginBtn = document.querySelector(".btn-login");
+        const signupBtn = document.querySelector(".btn-signup");
+
+        if (currentUser) {
+            loginBtn.textContent = currentUser;
+            signupBtn.textContent = "Logout";
+            signupBtn.onclick = () => {
+                localStorage.removeItem("currentUser");
+                location.reload();
+            };
+        }
+    </script>
+</body>
+</html>

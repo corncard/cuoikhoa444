@@ -1,0 +1,67 @@
+.background {
+  background: url("../img/bg-image.jpg") center/cover no-repeat;
+  /* height: 100vh; */
+}
+.box {
+  width: 500px;
+}
+/* .password-container {
+  position: relative;
+} */
+.divide::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translateY(-50%);
+  border-top: 1px solid #757575;
+  width: 100%;
+}
+.divide::after {
+  content: "Or";
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  width: 150px;
+  left: 50%;
+}
+.btn-social {
+  margin-top: 50px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+.btn-social img {
+  width: 24px;
+  height: 24px;
+}
+.btn-direction {
+  color: #56b280;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 10px;
+}
+.back-to-home {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 1000; /* Ensures it stays above the background */
+    transition: color 0.3s ease;
+}
+
+.back-to-home span {
+    transform: rotate(180deg); /* Flips the arrow to point left */
+    display: inline-block;
+}
+
+.back-to-home:hover {
+    color: #00b09b; /* Matches your success theme color */
+}

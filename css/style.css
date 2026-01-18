@@ -1,0 +1,719 @@
+/* --- THEME PALETTE (Based on your JSON) --- */
+:root {
+  --bg-color: #111827; /* Dark Blue/Gray Background */
+  --card-bg-color: #1f2933; /* Slightly Lighter Card Background */
+  --text-color: #d1d5db; /* Light Gray Text */
+  --accent-color: #3b82f6; /* Vibrant Blue Accent */
+  --text-dark: #ffffff; /* White for contrast on dark elements */
+  --error-color: #ef4444; /* Red for Log Out/Error */
+}
+
+/* --- BASE STYLES --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+/* 1. Header Background & Border */
+header {
+  background-color: #1a1c23; /* Slightly lighter than the body for depth */
+  border-bottom: 2px solid #2d313d; /* Subtle divider */
+  padding: 15px 0;
+}
+
+/* 2. Navigation Links (The biggest fix) */
+.main-nav .nav-item {
+  color: #cbd5e0; /* Light silver/gray */
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-nav .nav-item:hover {
+  color: #4da3ff; /* Glowing blue on hover */
+}
+
+/* 3. Button Consistency */
+.logo {
+  color: #4da3ff; /* Matching the button blue */
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.btn-signup {
+  background-color: #4da3ff;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-signup:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(77, 163, 255, 0.4);
+}
+
+/* 4. Cart Icon Tweak */
+.cart-icon {
+  font-size: 1.2rem;
+  margin: 0 15px;
+  color: #cbd5e0;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a {
+  color: var(--text-color);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--accent-color);
+}
+
+h2 {
+  color: var(--text-dark);
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--card-bg-color);
+}
+
+/* --- HEADER STYLES --- */
+header {
+  background-color: var(--card-bg-color); /* Use card background for header */
+  padding: 15px 0;
+  border-bottom: 2px solid var(--accent-color);
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  flex-shrink: 0;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  font-weight: 500;
+  padding: 5px 0;
+}
+
+/* User Controls */
+.user-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-bar {
+  display: flex;
+  background-color: var(--bg-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.search-bar input {
+  background: none;
+  border: none;
+  padding: 8px 10px;
+  color: var(--text-color);
+  outline: none;
+  width: 150px;
+}
+
+.search-bar button {
+  background-color: var(--accent-color);
+  color: var(--text-dark);
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.cart-icon {
+  font-size: 1.5rem;
+  color: var(--text-color);
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  font-weight: 600;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-login {
+  background: none;
+  color: var(--text-color);
+  border: 1px solid var(--text-color);
+}
+
+.btn-login:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.btn-signup {
+  /* Accent-filled button */
+  background-color: var(--accent-color);
+  color: var(--text-dark);
+}
+
+.btn-signup:hover {
+  background-color: #60a5fa; /* Slightly lighter accent on hover */
+}
+
+/* --- MAIN CONTENT STYLES --- */
+main {
+  padding: 40px 20px;
+}
+
+.main-section {
+  margin-bottom: 60px;
+}
+
+/* Update your product grid to handle single items or a clean row */
+.product-grid {
+  display: flex;
+  justify-content: center; /* Centers the single item */
+  gap: 20px;
+  padding: 20px 0;
+}
+/* Center the product card and ensure only one is visible */
+.carousel-item {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* .carousel-item.active {
+  display: flex; Only show the active product
+} */
+
+.product-card.single-view x {
+  width: 100%;
+  max-width: 500px; /* Makes the item look premium and large */
+  background: #1a1c23;
+  border: 1px solid #4da3ff;
+  padding: 30px;
+  margin: 0 auto;
+}
+
+.product-card.single-view .product-image img {
+  height: 250px; /* Bigger image for the single view */
+  object-fit: contain;
+}
+
+/* Fix for the images stretching or overlapping */
+.product-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain; /* Keeps the gear looking sharp, not squished */
+  margin-bottom: 15px;
+}
+
+.product-card {
+  background-color: var(--card-bg-color);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-image {
+  background-color: var(--bg-color);
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  color: var(--text-color);
+}
+
+.product-name {
+  color: var(--text-dark);
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  color: var(--accent-color); /* Accent color for prices */
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btn-add-to-cart {
+  /* Use accent color for 'Add to Cart' button */
+  background-color: var(--accent-color);
+  color: var(--text-dark);
+  width: 100%;
+  border: none;
+}
+
+.btn-add-to-cart:hover {
+  background-color: #60a5fa;
+}
+
+/* Daily News Ticker (Horizontal Scroll/Carousel) */
+.news-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; /* Enable horizontal scrolling */
+  padding-bottom: 15px; /* Space for scrollbar */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar for aesthetics (optional) */
+.news-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.article-card {
+  background-color: var(--card-bg-color);
+  padding: 15px;
+  border-radius: 6px;
+  min-width: 300px; /* Define card width for horizontal layout */
+  flex-shrink: 0;
+}
+
+.article-card h3 {
+  color: var(--text-dark);
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.read-more {
+  color: var(--accent-color);
+  font-weight: 500;
+  /* display: inline-block; */
+  margin-top: 10px;
+}
+
+/* Latest Game Tips (2-column layout) */
+.game-tips-layout {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(350px, 1fr)
+  ); /* Responsive 2-column or more */
+  gap: 20px;
+}
+
+.tip-card {
+  background-color: var(--card-bg-color);
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.tip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.tip-game {
+  font-weight: 500;
+  color: var(--text-color);
+  font-size: 0.9rem;
+}
+
+.tip-difficulty {
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 12px;
+  color: var(--text-dark);
+}
+
+/* Use accent color for difficulty tags */
+.difficulty-beginner {
+  background-color: #10b981; /* Green-ish for easy */
+}
+
+.difficulty-intermediate {
+  background-color: #fbbf24; /* Yellow-ish for medium */
+}
+
+.difficulty-advanced {
+  background-color: var(--accent-color); /* Blue accent for hard */
+}
+
+.tip-title {
+  color: var(--text-dark);
+  font-size: 1.2rem;
+}
+
+/* Shop By Category (Filterable Grid) */
+.category-view-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr; /* Sidebar and Grid columns */
+  gap: 30px;
+}
+
+.filter-sidebar {
+  background-color: var(--card-bg-color);
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.filter-sidebar h3 {
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.filter-sidebar ul {
+  list-style: none;
+}
+
+.filter-sidebar li {
+  padding: 5px 0;
+}
+
+.filter-sidebar a {
+  display: block;
+  color: var(--text-color);
+}
+
+.filter-sidebar a:hover {
+  color: var(--accent-color);
+  padding-left: 5px;
+}
+
+.product-listing-grid {
+  background-color: var(--card-bg-color);
+  padding: 20px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  color: var(--text-color);
+}
+
+/* --- FOOTER STYLES --- */
+footer {
+  background-color: var(--card-bg-color);
+  padding-top: 40px;
+  color: var(--text-color);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--bg-color);
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer-section h4 {
+  color: var(--text-dark);
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section li {
+  margin-bottom: 8px;
+}
+
+.social-links a {
+  margin-right: 10px;
+  color: var(--text-color);
+}
+
+.copyright {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.85rem;
+  background-color: #1a2432; /* Slightly darker than card-bg for contrast */
+}
+
+/* --- Responsive Adjustments (Basic) --- */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on medium screens */
+  }
+
+  .header-content {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .main-nav,
+  .user-controls {
+    flex-basis: 100%;
+    justify-content: center;
+  }
+
+  .category-view-layout {
+    grid-template-columns: 1fr; /* Stack sidebar and grid on small screens */
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr; /* 1 column on small screens */
+  }
+}
+/* --- Global Container --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- Fixed Product Grid --- */
+.product-grid {
+  display: grid;
+  /* This creates a responsive grid that automatically wraps cards */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* --- Fixed Product Card & Images --- */
+.product-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers content horizontally */
+  text-align: center;
+}
+
+.product-image {
+  width: 100%;
+  height: 200px; /* Forces a uniform height for all product boxes */
+  overflow: hidden; /* Clips anything that tries to pop out */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Keeps the whole image visible without distortion */
+  display: block;
+}
+
+/* --- Header Spacing Fix --- */
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.main-nav .nav-item {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* Basic Carousel Functionality */
+.carousel-inner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  width: 100%;
+}
+
+/* Ensure the carousel doesn't stretch the cards too thin */
+.carousel-item {
+  padding: 40px 0; /* Space for the arrows and indicators */
+}
+/* Custom styling for the Bootstrap Arrows to make them "Gamer Blue" */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #4da3ff;
+  border-radius: 50%;
+  padding: 20px;
+}
+
+/* Center and style the product card inside the slide */
+.product-card {
+  background: #1a1c23;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  border-color: #4da3ff;
+  transform: scale(1.02);
+}
+.carousel-item.active {
+  display: block; /* Only show active slide */
+}
+
+.carousel-control {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  z-index: 10;
+}
+
+.next {
+  right: 0;
+}
+.prev {
+  left: 0;
+}
+
+.product-row {
+  display: flex; /* Turns the container into a flexbox */
+  flex-direction: row; /* Aligns items side-by-side */
+  justify-content: center; /* Centers the cards on the screen */
+  gap: 20px; /* Adds space between the cards */
+  padding: 20px;
+  flex-wrap: nowrap; /* Prevents cards from jumping to a new line on laptop */
+}
+
+/* Ensure individual cards don't take up the full width */
+.product-row .product-card {
+  flex: 0 1 350px; /* Allows cards to grow/shrink but sets base width to 350px */
+  min-width: 280px;
+}
+
+/* Sidebar Styling */
+.category-sidebar {
+    background-color: #1a1c23;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.category-list .cat-item {
+    color: #b0b0b0;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+.category-list .cat-item:hover {
+    color: #fff;
+    background-color: #252830;
+}
+
+/* Active State (When clicked) */
+.category-list .cat-item.active {
+    color: #4da3ff; /* Gamer Blue */
+    border-left: 3px solid #4da3ff;
+    background-color: #252830;
+    font-weight: bold;
+}
+
+/* Ensure grid looks good */
+.product-card {
+    background: #1a1c23;
+    border: 1px solid #333;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    color: white;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.small-container {
+    /* Size and Positioning */
+    max-width: 400px;       /* Limits the width */
+    width: 90%;             /* Makes it responsive on small screens */
+    margin: 20px auto;      /* Centers it horizontally */
+    
+    /* Styling */
+    background-color: #1a1c23; /* Dark navy/gray matching your theme */
+    color: #ffffff;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    
+    /* Optional Gaming Glow */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: border-color 0.3s ease;
+}
+
+.small-container:hover {
+    border-color: #4da3ff;  /* Glows blue when you hover */
+}
